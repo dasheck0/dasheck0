@@ -5,7 +5,7 @@ I’m **CTO at [NanoGiants](https://github.com/nanogiants)** and **CTO & Founder
 <a href="https://github.com/dasheck0/books">
   <picture>
     <source media="(max-width: 1000px)" srcset="assets/books-mobile.png">
-    <img width="100%" src="assets/books.png" alt="Learn · Books — My AI-generated study guides and interactive labs on coding agents, knowledge graphs and 2D terrain.">
+    <img align="top" width="100%" src="assets/books.png" alt="Learn · Books — My AI-generated study guides and interactive labs on coding agents, knowledge graphs and 2D terrain.">
   </picture>
 </a>
 
