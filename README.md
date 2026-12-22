@@ -1,16 +1,14 @@
-# Stefan Neidig’s workbench
-
 I’m **CTO at [NanoGiants](https://github.com/nanogiants)** and **CTO & Founder at [NanoVerse AI](https://nanoverse-ai.de/)**. Here’s what I’m studying and what I use to build software.
 
 <a href="https://github.com/dasheck0/books">
   <picture>
-    <source media="(max-width: 1000px)" srcset="assets/books-mobile.png">
-    <img align="top" width="100%" src="assets/books.png" alt="Learn · Books — My AI-generated study guides and interactive labs on coding agents, knowledge graphs and 2D terrain.">
+    <source media="(max-width: 1000px)" srcset="assets/featured-books-mobile.png">
+    <img align="top" width="100%" src="assets/featured-books.png" alt="Learn · Books — My AI-generated study guides and interactive labs on coding agents, knowledge graphs and 2D terrain.">
   </picture>
 </a>
 
 <p>
-  <a href="https://github.com/dasheck0/qraft"><img width="50%" src="assets/qraft.png" alt="Reuse · Qraft — Pull just the files you need from a template repo."></a><a href="https://github.com/dasheck0/skills"><img width="50%" src="assets/skills.png" alt="Reuse · AI Skills — Give coding agents reusable instructions for recurring tasks."></a>
+  <a href="https://github.com/dasheck0/qraft"><img width="50%" src="assets/featured-qraft.png" alt="Reuse · Qraft — Pull just the files you need from a template repo."></a><a href="https://github.com/dasheck0/skills"><img width="50%" src="assets/featured-skills.png" alt="Reuse · AI Skills — Give coding agents reusable instructions for recurring tasks."></a>
 </p>
 
 ## More projects
