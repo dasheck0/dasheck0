@@ -9,9 +9,8 @@ I’m **CTO at [NanoGiants](https://github.com/nanogiants)** and **CTO & Founder
   </picture>
 </a>
 
-<p align="center">
-  <a href="https://github.com/dasheck0/qraft"><img width="380" src="assets/qraft.png" alt="Reuse · Qraft — Pull just the files you need from a template repo."></a>
-  <a href="https://github.com/dasheck0/skills"><img width="380" src="assets/skills.png" alt="Reuse · AI Skills — Give coding agents reusable instructions for recurring tasks."></a>
+<p>
+  <a href="https://github.com/dasheck0/qraft"><img width="50%" src="assets/qraft.png" alt="Reuse · Qraft — Pull just the files you need from a template repo."></a><a href="https://github.com/dasheck0/skills"><img width="50%" src="assets/skills.png" alt="Reuse · AI Skills — Give coding agents reusable instructions for recurring tasks."></a>
 </p>
 
 ## More projects
@@ -34,18 +33,13 @@ More on [LinkedIn](https://www.linkedin.com/in/stefan-neidig-267aa41a5/recent-ac
 
 ## Things I code with
 
-**Tools**
-
-![TypeScript](assets/badges/typescript.svg)
-![Node.js](assets/badges/node.svg)
-![OpenCode](assets/badges/opencode.svg)
-![Codex](assets/badges/codex.svg)
-![Paseo](assets/badges/paseo.svg)
-
-**Concepts**
-
-![Knowledge Graphs](assets/badges/graphs.svg)
-![RAG](assets/badges/rag.svg)
-![AI Agents](assets/badges/agents.svg)
-![MCP](assets/badges/mcp.svg)
-![Workflow Automation](assets/badges/automation.svg)
+[![TypeScript](assets/badges/typescript.svg)](https://www.typescriptlang.org/)
+[![Node.js](assets/badges/node.svg)](https://nodejs.org/)
+[![OpenCode](assets/badges/opencode.svg)](https://opencode.ai/)
+[![Codex](assets/badges/codex.svg)](https://openai.com/codex/)
+[![Paseo](assets/badges/paseo.svg)](https://paseo.sh/)
+[![Knowledge Graphs](assets/badges/graphs.svg)](https://en.wikipedia.org/wiki/Knowledge_graph)
+[![RAG](assets/badges/rag.svg)](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
+[![AI Agents](assets/badges/agents.svg)](https://en.wikipedia.org/wiki/AI_agent)
+[![MCP](assets/badges/mcp.svg)](https://en.wikipedia.org/wiki/Model_Context_Protocol)
+[![Workflow Automation](assets/badges/automation.svg)](https://en.wikipedia.org/wiki/Workflow_automation)
